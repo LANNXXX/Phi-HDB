@@ -1,0 +1,11 @@
+# Reference environment: Python 3.11, Linux, CUDA 12.1.
+# Install the matching PyTorch and DGL builds before installing this file.
+torch==2.1.0+cu121
+dgl==2.4.0+cu121
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.16.2
+scikit-learn==1.4.0
+gensim==4.4.0
+rpy2==3.5.17
+tqdm==4.67.1
